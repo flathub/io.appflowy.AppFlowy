@@ -80,8 +80,8 @@ modules:
       - ln -s /app/appflowy/AppFlowy /app/bin/AppFlowy
     sources:
       - type: archive
-        url: https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-linux-x86_64.tar.gz
-        sha256: 91ae2d18fcdd7662b1f9176a2b0a3d20d7231161699e4bfe367fa08250d256cc
+        url: https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-linux-x86_64.tar.gz
+        sha256: fc51df58675794ff0f5dce0488d105e1ac4c6f8ebfa78675e7e3b52d5bc524e0
         x-checker-data:
           type: anitya
           project-id: 309593
